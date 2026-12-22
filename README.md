@@ -5,7 +5,7 @@ Official Homebrew Tap for [AnyCue](https://anycue.dev) — native mobile compani
 ## Install
 
 ```bash
-brew install --cask yousurm/tap/anycue
+brew install --cask molabuzz/tap/anycue
 ```
 
 ## Upgrade
@@ -13,5 +13,5 @@ brew install --cask yousurm/tap/anycue
 AnyCue includes built-in Sparkle automatic updates. You can also upgrade via Homebrew:
 
 ```bash
-brew upgrade --cask yousurm/tap/anycue
+brew upgrade --cask molabuzz/tap/anycue
 ```
