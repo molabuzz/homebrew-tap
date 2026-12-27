@@ -1,6 +1,6 @@
 cask "anycue" do
-  version "1.1.8,33"
-  sha256 "ebbf47ecf9eb9e97287ca8dbc9da53ac3f93b24b7d2b7a9b145cebb91fff45a4"
+  version "1.1.9,34"
+  sha256 "59c4ba4f1a5a011a027c0ed1b582846dbd78e70f53e841ee55eb53ea40b7526f"
 
   url "https://anycue.dev/releases/#{version.csv.first}/b#{version.csv.second}/AnyCue-#{version.csv.first}-b#{version.csv.second}.dmg"
   name "AnyCue"
